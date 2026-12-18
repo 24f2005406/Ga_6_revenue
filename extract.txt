@@ -1,0 +1,10 @@
+Revenue extraction instructions
+
+1. Open the GA6 Revenue Observatory assessment.
+2. Select Week 1 and inspect dates D01 through D06.
+3. Click each date or bar to reveal its exact revenue value.
+4. Repeat for Week 2, dates D07 through D12.
+5. Record the exact whole-dollar values shown in digits.
+6. Map each value to its corresponding date code.
+7. Save the assignment ID and all 12 values in report.json.
+8. Verify that all values are integers and that no date is missing.
