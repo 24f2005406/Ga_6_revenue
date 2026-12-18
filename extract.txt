@@ -8,3 +8,4 @@ Revenue extraction instructions
 6. Map each value to its corresponding date code.
 7. Save the assignment ID and all 12 values in report.json.
 8. Verify that all values are integers and that no date is missing.
+
